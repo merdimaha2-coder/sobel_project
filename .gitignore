@@ -1,0 +1,28 @@
+# Quartus
+db/
+incremental_db/
+output_files/
+simulation/
+*.qws
+*.bak
+vhdl/quartus/soc_sw/
+*.sopcinfo
+
+# Questa
+work/
+transcript
+*.wlf
+
+# Nios V
+niosv/app/build/
+niosv/bsp/*
+!niosv/bsp/settings.bsp
+*.elf
+
+# Python
+__pycache__/
+.venv/
+
+# licences
+*.lic
+license*.dat
